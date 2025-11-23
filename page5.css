@@ -1,0 +1,9 @@
+.float-left {
+    float: left; width: 150px; height: 100px; background: lightblue; margin-right: 10px;
+}
+.float-right {
+    float: right; width: 150px; height: 100px; background: lightgreen; margin-left: 10px;
+}
+.clear {
+    clear: both; background: #f0d0ff; padding: 10px;
+}

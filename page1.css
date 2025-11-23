@@ -1,0 +1,9 @@
+.block {
+    background: lightblue;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+
+.inline {
+    background: lightgreen;
+}

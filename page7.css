@@ -1,0 +1,40 @@
+.static {
+    position: static;
+    background: #e0e0ff;
+    padding: 5px;
+}
+.relative {
+    position: relative;
+    left: 20px;
+    background: #d0ffd0;
+    padding: 5px;
+}
+.absolute-wrapper {
+    position: relative;
+    height: 150px;
+    border: 1px solid black;
+}
+.absolute {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #ffd0d0;
+    padding: 5px;
+}
+.fixed {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    background: #ffdf80;
+    padding: 5px;
+}
+.sticky {
+    position: sticky;
+    top: 0;
+    background: #c0f0ff;
+    padding: 5px;
+}
+body {
+    height: 2000px;
+    font-family: Arial, sans-serif;
+}

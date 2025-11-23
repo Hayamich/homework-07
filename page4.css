@@ -1,0 +1,19 @@
+.block {
+    display: block; background: #d0f0ff; margin: 10px 0; padding: 10px;
+}
+.inline {
+    display: inline; background: #ffd0d0; padding: 2px 5px;
+}
+.flex {
+    display: flex; gap: 10px; background: #e0ffe0; padding: 10px;
+}
+
+.box1, .box2 {
+    width: 200px; padding: 20px; border: 5px solid black; margin-bottom: 10px;
+}
+.box1 {
+    box-sizing: content-box; background: #fff0c2;
+}
+.box2 {
+    box-sizing: border-box; background: #ffe2f5;
+}
